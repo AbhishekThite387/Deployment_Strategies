@@ -12,7 +12,7 @@
   - Faster Rollback
   - More Frequency
 
-## Types of deployment strategies
+## Types of deployment strategies -
 
 | Types    | Links |
 | -------- | ------- |
